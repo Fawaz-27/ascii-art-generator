@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+ascii_art.html
+ascii_art.txt
